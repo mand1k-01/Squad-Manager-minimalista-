@@ -1,7 +1,6 @@
+<img width="1800" height="966" alt="image" src="https://github.com/user-attachments/assets/6ef1f129-9bca-48c3-a3b6-7cc191a8c5fb" />
 
-
-
-# Squad-Manager-minimalista-
+# Squad Manager (minimalista)
 
 Este é o meu primeiro projeto -  mesmo sendo bem simples! Ele demonstra um pouco de como tem sido minha jornada como desenvolvedor e do meu progresso ao longo de dois meses de estudo. 
 Para mais informações, leia abaixo:
